@@ -1,0 +1,4 @@
+features,sizes,silhouette,DB,CH,jaccard,ARI_with_trend,cities_in_smaller
+Trend (slopes),22 / 13,0.162,2.005,6.652,0.799,1.0,6
+Mean level 2020-2024,24 / 11,0.124,2.491,4.271,0.537,0.007,1
+Level in 2024,22 / 13,0.089,2.24,4.992,0.543,0.212,0

@@ -1,0 +1,10 @@
+indicator,unit,C1_mean,C1_sd,C2_mean,C2_sd,C1_z,C2_z,difference_z
+GRDP (log),log points/yr,0.047,0.005,0.047,0.01,0.023,-0.039,0.063
+Poverty rate,pct. points/yr,-0.319,0.134,-0.204,0.123,-0.305,0.517,-0.822
+Improved sanitation,pct. points/yr,0.998,1.106,0.385,0.746,0.223,-0.377,0.601
+Industrial contribution,pct. points/yr,0.245,0.249,-0.154,0.311,0.445,-0.754,1.199
+Industrial growth rate,pct. points/yr,1.295,0.34,1.149,0.761,0.102,-0.173,0.275
+Industrial establishments (log),log points/yr,0.17,0.208,0.181,0.13,-0.021,0.036,-0.058
+Labor force participation,pct. points/yr,1.419,0.9,0.513,0.695,0.361,-0.611,0.972
+Open unemployment,pct. points/yr,-0.301,0.169,-0.775,0.235,0.583,-0.987,1.57
+Human Development Index,index points/yr,0.561,0.082,0.606,0.071,-0.208,0.352,-0.56

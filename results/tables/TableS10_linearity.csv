@@ -1,0 +1,10 @@
+indicator,years,median_R2,share_R2_above_0_8,regions_quadratic_better
+GRDP (log),5,0.996,0.971,26.0
+Poverty rate,5,0.701,0.229,10.0
+Improved sanitation,5,0.478,0.229,18.0
+Industrial contribution,4,0.895,0.657,
+Industrial growth rate,5,0.561,0.029,31.0
+Industrial establishments (log),5,0.69,0.343,27.0
+Labor force participation,5,0.454,0.229,16.0
+Open unemployment,5,0.77,0.429,23.0
+Human Development Index,5,0.984,1.0,20.0

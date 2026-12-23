@@ -1,0 +1,36 @@
+region,cluster,silhouette,assignment_consistency,medoid,ambiguous
+Pemalang,1,0.315,0.999,False,False
+Kebumen,1,0.314,0.998,False,False
+Grobogan,1,0.311,0.998,True,False
+Banjarnegara,1,0.309,0.995,False,False
+Pati,1,0.306,0.995,False,False
+Brebes,1,0.263,0.997,False,False
+Magelang,1,0.249,0.965,False,False
+Purbalingga,1,0.244,0.999,False,False
+Banyumas,1,0.241,0.99,False,False
+Sragen,1,0.232,0.99,False,False
+Purworejo,1,0.205,0.996,False,False
+Rembang,1,0.176,0.979,False,False
+Tegal,1,0.167,0.987,False,False
+Demak,1,0.147,0.87,False,False
+Wonosobo,1,0.139,0.95,False,False
+Batang,1,0.117,0.687,False,True
+Wonogiri,1,0.1,0.725,False,True
+Klaten,1,0.1,0.875,False,False
+Temanggung,1,0.087,0.86,False,False
+Semarang,1,0.047,0.457,False,True
+Blora,1,0.045,0.763,False,True
+Boyolali,1,-0.038,0.283,False,True
+Kota Semarang,2,0.234,0.993,False,False
+Sukoharjo,2,0.23,0.961,False,False
+Kota Salatiga,2,0.212,0.95,False,False
+Kota Surakarta,2,0.211,0.994,False,False
+Jepara,2,0.151,0.916,True,False
+Kota Magelang,2,0.113,0.906,False,False
+Kota Tegal,2,0.096,0.872,False,False
+Kota Pekalongan,2,0.09,0.794,False,False
+Kudus,2,0.086,0.904,False,False
+Karanganyar,2,0.085,0.953,False,False
+Pekalongan,2,0.08,0.742,False,True
+Kendal,2,0.039,0.986,False,True
+Cilacap,2,-0.02,0.659,False,True

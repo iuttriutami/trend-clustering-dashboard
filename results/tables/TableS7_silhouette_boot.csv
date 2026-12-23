@@ -1,0 +1,4 @@
+version,mean,q025,q975
+observed (35 regions),0.162,,
+"bootstrap, repeated draws kept",0.25,0.139,0.476
+"bootstrap, repeated draws removed",0.161,0.097,0.23

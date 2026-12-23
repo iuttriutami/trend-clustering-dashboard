@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Trend-based clustering of regional development in Central Java, 2020-2024: code, data and Shiny dashboard"
+authors:
+  - family-names: "Utami"
+    given-names: "Iut Tri"
+    affiliation: "Department of Statistics, Faculty of Science and Mathematics, Universitas Diponegoro, Semarang, Indonesia"
+    email: "triutami@live.undip.ac.id"
+    orcid: "https://orcid.org/0000-0002-0162-2667"
+  - family-names: "Izati"
+    given-names: "Prajna Pramita"
+    affiliation: "Department of Statistics, Faculty of Science and Mathematics, Universitas Diponegoro, Semarang, Indonesia"
+    email: "prajnapramitaizati@lecturer.undip.ac.id"
+    orcid: "https://orcid.org/0009-0000-9486-9900"
+  - family-names: "Yasin"
+    given-names: "Hasbi"
+    affiliation: "Department of Statistics, Faculty of Science and Mathematics, Universitas Diponegoro, Semarang, Indonesia"
+    email: "hasbiyasin@live.undip.ac.id"
+    orcid: "https://orcid.org/0000-0002-4887-9646"
+version: "1.0.0"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/iuttriutami/trend-clustering-dashboard"
+keywords:
+  - trend-based clustering
+  - regional development
+  - K-Medoids
+  - cluster stability
+  - bootstrap Jaccard
+preferred-citation:
+  type: article
+  title: "A Validation Framework for Trend-Based Clustering of Regional Development: Multi-Algorithm Agreement and Bootstrap Stability"
+  authors:
+    - family-names: "Utami"
+      given-names: "Iut Tri"
+      orcid: "https://orcid.org/0000-0002-0162-2667"
+    - family-names: "Izati"
+      given-names: "Prajna Pramita"
+      orcid: "https://orcid.org/0009-0000-9486-9900"
+    - family-names: "Yasin"
+      given-names: "Hasbi"
+      orcid: "https://orcid.org/0000-0002-4887-9646"
+  journal: "Thailand Statistician"
+  status: submitted

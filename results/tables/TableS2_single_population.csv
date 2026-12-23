@@ -1,0 +1,4 @@
+statistic,observed,null_mean,null_q05,null_q95,p_value
+Silhouette,0.162,0.127,0.083,0.181,0.134
+CH,6.652,6.006,4.011,8.793,0.301
+Jaccard,0.799,0.668,0.568,0.783,0.04

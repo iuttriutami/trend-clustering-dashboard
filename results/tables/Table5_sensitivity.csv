@@ -1,0 +1,27 @@
+setting,sizes,silhouette,ARI,regions_moved
+"Main analysis (OLS, 2020-2024)",22 / 13,0.1624,1.0,0
+Theil-Sen slopes,22 / 13,0.1167,0.2729,8
+Leave out 2020 (window 2021-2024),22 / 13,0.1277,0.4143,6
+Leave out 2021,19 / 16,0.1318,0.3417,7
+Leave out 2022,22 / 13,0.1615,1.0,0
+Leave out 2023,19 / 16,0.1491,0.4156,6
+Leave out 2024 (window 2020-2023),24 / 11,0.1327,0.7772,2
+Window 2022-2024,19 / 16,0.1224,-0.0277,17
+Drop GRDP (log),20 / 15,0.1618,0.5833,4
+Drop Poverty rate,22 / 13,0.171,1.0,0
+Drop Improved sanitation,22 / 13,0.1796,1.0,0
+Drop Industrial contribution,18 / 17,0.1497,0.2748,8
+Drop Industrial growth rate,18 / 17,0.1765,0.5837,4
+Drop Industrial establishments (log),22 / 13,0.191,1.0,0
+Drop Labor force participation,18 / 17,0.1506,0.3419,7
+Drop Open unemployment,18 / 17,0.1184,0.2143,9
+Drop Human Development Index,21 / 14,0.1765,0.6772,3
+Drop industrial contribution and establishments,19 / 16,0.1806,0.3417,7
+Manhattan distance,18 / 17,0.1617,0.5837,4
+Data as first compiled (uncorrected),21 / 14,0.167,0.8857,1
+Four disputed 2024 counts as published,19 / 16,0.1333,0.4962,5
+Four disputed 2024 counts times ten,22 / 13,0.1631,1.0,0
+All six 2024 counts as first compiled,19 / 16,0.133,0.4962,5
+Industrial contribution from 2022-2024 only,21 / 14,0.161,0.8857,1
+"Industrial contribution, 2021 estimated",22 / 13,0.1633,1.0,0
+"Industrial contribution at constant prices, all years",20 / 15,0.1509,0.7782,2
